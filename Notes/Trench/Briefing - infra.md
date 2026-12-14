@@ -41,3 +41,5 @@ IAM setup
 GKE is optimised  
   
 realm terraform project to make IAC as a practice
+
+See [[Trench Infrastructure]] for the expanded onboarding notes.

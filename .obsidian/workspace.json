@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/y-cipher/BITS Pilani WILP — MBA in AI for Business.md",
+                "file": "Summa.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BITS Pilani WILP — MBA in AI for Business"
+              "title": "Summa"
+            }
+          },
+          {
+            "id": "8dcab8f0172b37ae",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Trench/Briefing - infra.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Briefing - infra"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -201,11 +216,14 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "afe3cd1f23eed68a",
+  "active": "3da8825b2b0b65e5",
   "lastOpenFiles": [
+    "Notes/Trench",
+    "Summa.md",
+    "Notes/Trench/Briefing - infra.md",
+    "Daily/Remember.md",
     "Notes/y-cipher/Running cost.md",
     "Notes/y-cipher/BITS Pilani WILP — MBA in AI for Business.md",
-    "Summa.md",
     "Notes/y-cipher",
     "Notes/y-cipher/Running Cost.md",
     "Books/Political/milestones-f1.pdf",
@@ -232,14 +250,10 @@
     "Notes/learnings/System-Design/Usecases/Google - Tail-Tolerant Reads with Hedged Requests.md",
     "Notes/learnings/System-Design/Usecases/Google - Globally Consistent Transactions with Spanner.md",
     "Notes/learnings/System-Design/Usecases/Google - Dapper Distributed Tracing.md",
-    "Notes/learnings/System-Design/Usecases/GitHub - Online Schema Migrations with gh-ost.md",
-    "Notes/learnings/System-Design/Concepts/Hierarchical Spatial Indexing.md",
-    "Notes/learnings/System-Design/Concepts/External Consistency.md",
     "Notes/learnings/Interview Prep",
     "output/axios-achronos/ambi-moorthy/ambi-moorthy-thank-you-poster.png",
     "output/axios-achronos/ambi-moorthy",
     "output/axios-achronos",
-    "output",
     "output/axios-achronos/achronos-green-gold-v2.png",
     "output/axios-achronos/achronos-doomsday-green-v3.png",
     "output/axios-achronos/achronos-concept-preview.png",
